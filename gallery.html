@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المعرض | Coffee Bliss</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">☕ Coffee <span>Bliss</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="menu.html">القائمة</a>
+        <a href="gallery.html" class="active">المعرض</a>
+        <a href="contact.html" class="btn">اتصل بنا</a>
+        <button id="themeToggle" class="btn" aria-label="تبديل الوضع">🌓</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="فتح/إغلاق القائمة">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>صور من أجوائنا</h1>
+      <div class="grid cards-3 gallery">
+        <img src="file_0000000061c861f79f04f62b756d6dbe (5).png" alt="الداخل" class="gallery-item reveal" />
+        <img src="file_00000000d9e461f486bf644e64616c12.png" alt="لاتيه" class="gallery-item reveal" />
+        <img src="file_000000006a9461f9946e0da780b55c04.png" alt="حبوب" class="gallery-item reveal" />
+        <!--<img src="assets/img/espresso.jpg" alt="إسبرسو" class="gallery-item reveal" />
+        <img src="assets/img/coldbrew.jpg" alt="كولد برو" class="gallery-item reveal" />
+        <img src="assets/img/hero.jpg" alt="قهوة" class="gallery-item reveal" />-->
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">×</button>
+      <img id="lightboxImg" alt="صورة مكبرة" />
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Coffee Bliss</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

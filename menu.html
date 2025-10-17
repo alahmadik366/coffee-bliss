@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>القائمة | Coffee Bliss</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">☕ Coffee <span>Bliss</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="menu.html" class="active">القائمة</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="contact.html" class="btn">اتصل بنا</a>
+        
+        <button id="themeToggle" class="btn" aria-label="تبديل الوضع">🌓</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="فتح/إغلاق القائمة">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>قائمة المشروبات</h1>
+
+      <div class="grid cards-3">
+        <article class="card reveal" data-cat="espresso">
+          <img src="file_00000000b44861f6a347e58d13f8410b (2).png" alt="إسبرسو" />
+          <div class="card-body">
+            <div class="row-between">
+              <h3>إسبرسو</h3>
+              <span class="price">1000 ريال</span>
+            </div>
+            <p> استيقظ مع الاسبريسو المركز</p>
+            <button class="btn add-to-cart" data-id="espresso" data-name="إسبرسو" data-price="2.5">
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="milk">
+          <img src="file_00000000dfa061f483c8a787d7cc661b (2).png" alt="لاتيه" />
+          <div class="card-body">
+            <div class="row-between">
+              <h3>لاتيه</h3>
+              <span class="price">1500 ريال</span>
+            </div>
+            <p>استيقظ مع اللاتيه المخمليه</p>
+            <button class="btn add-to-cart" data-id="latte" data-name="لاتيه" data-price="3.5">
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="cold">
+          <img src="file_00000000f424620aa323b849c00f070a (2).png" alt="كولد برو" />
+          <div class="card-body">
+            <div class="row-between">
+              <h3>كولد برو</h3>
+              <span class="price">2000 ريال</span>
+            </div>
+            <p>انتعش مع كولد برو</p>
+            <button class="btn add-to-cart" data-id="coldbrew" data-name="كولد برو" data-price="4.0">
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Coffee Bliss</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

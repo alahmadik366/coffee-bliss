@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Bliss | الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">☕ Coffee <span>Bliss</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="menu.html">القائمة</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="contact.html" class="btn">اتصل بنا</a>
+        <button id="themeToggle" class="btn" aria-label="تبديل الوضع">🌓</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="فتح/إغلاق القائمة">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <h1>قهوتك المفضلة تبدأ من هنا</h1>
+        <p>نحمّص أجود الحبوب ونحضرها بحب. اكتشف عالم القهوة المختصة معنا.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="menu.html">شاهد القائمة</a>
+          <a class="btn btn-outline" href="about.html">تعرف علينا</a>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <img src="file_00000000d93c620aac361a67dc8bb754.png" alt="فنجان قهوة" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights / Cards -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">أبرز ما لدينا</h2>
+      <div class="grid cards-3">
+        <article class="card reveal">
+          <img src="file_00000000a0046246ad19d330de28d9ed.png" alt="لاتيه" />
+          
+          <div class="card-body">
+            <h3>الاسبريسو</h3>
+            <p>حليب مبخر مع إسبرسو غني وتوازن مثالي.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="file_00000000e9f46243849e9aa724d04eed.png" alt="إسبرسو مركز"/>
+          <h3>لاتيه مخملي</h3>
+            <p>لاتيه لعشّاق الشوكولا واللوز.</p>
+          
+          
+        </article>
+        <article class="card reveal">
+          <img src="file_00000000524061f493932bd24c60cd86 (2).png" alt="كولد برو"/>
+          <div class="card-body">
+            <h3>كولد برو منعش</h3>
+            <p>استخلاص بارد طويل يمنحك نعومة ونقاء عاليين.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple Slider -->
+  <section class="section alt">
+    <div class="container">
+      <h2 class="section-title">آراء الزبائن</h2>
+      <div class="slider" id="slider">
+        <div class="slide active">"أفضل لاتيه ذقته!" — ندى</div>
+        <div class="slide">"جلسات هادئة وموسيقى لطيفة" — علاء</div>
+        <div class="slide">"قائمة متنوعة وأسعار مناسبة" — فاطمة</div>
+      </div>
+      <div class="slider-controls">
+        <button class="dot active" data-index="0" aria-label="التقييم 1"></button>
+        <button class="dot" data-index="1" aria-label="التقييم 2"></button>
+        <button class="dot" data-index="2" aria-label="التقييم 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Coffee Bliss</h3>
+        <p><em>كل رشفة قصة</em>. نسعى لتقديم تجربة ممتعة لعشّاق القهوة.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="menu.html">القائمة</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ساعات العمل</h4>
+        <ul>
+          <li>السبت - الخميس: 8ص - 11م</li>
+          <li>الجمعة: 4م - 11م</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> Coffee Bliss. جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
